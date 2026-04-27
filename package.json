@@ -1,0 +1,17 @@
+{
+  "name": "salesflow-crm",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @salesflow/web",
+    "build": "npm run build -w @salesflow/web",
+    "lint": "npm run lint -w @salesflow/web",
+    "dev:web": "npm run dev -w @salesflow/web",
+    "build:web": "npm run build -w @salesflow/web",
+    "lint:web": "npm run lint -w @salesflow/web"
+  }
+}

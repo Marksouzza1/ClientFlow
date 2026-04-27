@@ -1,0 +1,10 @@
+{
+  "name": "@salesflow/api",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "echo \"API ainda nao implementada\"",
+    "lint": "echo \"API ainda nao implementada\"",
+    "build": "echo \"API ainda nao implementada\""
+  }
+}
